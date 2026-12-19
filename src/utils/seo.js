@@ -1,4 +1,4 @@
-const SITE_URL = import.meta.env.VITE_SITE_URL || "https://badalbabaprinting.com";
+const SITE_URL = import.meta.env.VITE_SITE_URL || "https://badal-baba-printing.onrender.com";
 
 export function updatePageSEO({ title, description, path = "/" }) {
   document.title = title;
