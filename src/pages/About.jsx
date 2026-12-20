@@ -26,7 +26,7 @@ export default function About() {
         <div className="container about-owner-grid">
           <div className="owner-frame animate-fade-up">
             <img
-              src="/assets/owner-portrait.jpg"
+              src="assets\WhatsApp Image 2026-12-19 at 5.23.47 PM.jpeg"
               alt="Owner of Badal Baba Printing Press and Digital Services in Chainpur"
             />
             <div className="owner-caption">

@@ -60,7 +60,7 @@ export default function Home() {
           <div className="hero-showcase animate-fade-up animate-delay-1">
             <div className="hero-image-box">
               <img
-                src="/assets/home-hero-banner.jpg"
+                src="assets\image.png"
                 alt="Badal Baba Printing Press and Digital Services Banner"
               />
             </div>
